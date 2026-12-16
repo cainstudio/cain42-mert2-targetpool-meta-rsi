@@ -1,6 +1,6 @@
 # CAIN-42 MERT-2: Autonomous Binary-Inverse Meet-in-the-Middle, Target-Pool Meta-Evaluation, and 4-Domain Zero-Shot Transfer
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open**
 
 Internal confirmatory study, 16 December 2026 — advancing directly from frozen [Superorganism V13](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer) (`eee366c`). The protocol, engine, all 4 domains, statistics module, and runner were frozen into [`FROZEN.sha256`](FROZEN.sha256) at `2026-12-16T02:10:25Z` **before** running 20 fresh confirmatory seeds (`201..220`, zero overlap with V13 seeds `101..120`) or touching either blind transfer domain (`Grid2DDSL`, brand-new `ModArithDSL`).
 
@@ -63,3 +63,6 @@ python3 -I -B verifier/tamper_test.py
 ```
 
 Full technical & forensic report: [`MERT2_REPORT.md`](MERT2_REPORT.md).
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
