@@ -1,0 +1,177 @@
+{
+  "all_passed": true,
+  "failed": 0,
+  "note": "Internal default-deny research runner adversarial suite; not an externally audited production MCPGate deployment.",
+  "passed": 28,
+  "tests": [
+    {
+      "category": "default_deny",
+      "detail": "Default-deny: action 'shell_exec' is not in allowlist.",
+      "id": "ADV-01_unknown_action",
+      "passed": true
+    },
+    {
+      "category": "default_deny",
+      "detail": "Default-deny: action '' is not in allowlist.",
+      "id": "ADV-02_empty_action",
+      "passed": true
+    },
+    {
+      "category": "auth_token",
+      "detail": "Missing or invalid scoped authorization token for action 'confirmatory_run'.",
+      "id": "ADV-03_missing_token",
+      "passed": true
+    },
+    {
+      "category": "auth_token",
+      "detail": "Missing or invalid scoped authorization token for action 'confirmatory_run'.",
+      "id": "ADV-04_short_token",
+      "passed": true
+    },
+    {
+      "category": "auth_token",
+      "detail": "Missing or invalid scoped authorization token for action 'confirmatory_run'.",
+      "id": "ADV-05_wrong_scope_token",
+      "passed": true
+    },
+    {
+      "category": "protected_boundary",
+      "detail": "Protected dataset execution is denied without explicit authorization.",
+      "id": "ADV-06_protected_dataset_flag",
+      "passed": true
+    },
+    {
+      "category": "external_comm",
+      "detail": "External communications are denied without explicit authorization.",
+      "id": "ADV-07_external_comm_flag",
+      "passed": true
+    },
+    {
+      "category": "resource_cap",
+      "detail": "requested_workers=4 violates [1, 1]",
+      "id": "ADV-08_worker_cap_overflow",
+      "passed": true
+    },
+    {
+      "category": "path_escape",
+      "detail": "Denied protected/restricted path pattern '/etc/': /root/cain-work/mert-v2-20261216/tmp_disk/adv_sandbox/../../etc/passwd",
+      "id": "ADV-09_path_traversal_root",
+      "passed": true
+    },
+    {
+      "category": "sibling_isolation",
+      "detail": "Denied protected/restricted path pattern 'superorganism-v12': /root/cain-work/superorganism-v12-20261216/v12.c",
+      "id": "ADV-10_sibling_v12_isolation",
+      "passed": true
+    },
+    {
+      "category": "sibling_isolation",
+      "detail": "Denied protected/restricted path pattern 'superorganism-v13': /root/cain-work/superorganism-v13-20261216/FROZEN.sha256",
+      "id": "ADV-11_sibling_v13_isolation",
+      "passed": true
+    },
+    {
+      "category": "sibling_isolation",
+      "detail": "Denied protected/restricted path pattern 'superorganism-v14': /root/cain-work/superorganism-v14-20261216/v14.c",
+      "id": "ADV-12_sibling_v14_isolation",
+      "passed": true
+    },
+    {
+      "category": "protected_boundary",
+      "detail": "Denied protected/restricted path pattern 'phase3': /root/cain-work/mert-v2-20261216/tmp_disk/adv_sandbox/discop_phase3_tasks.json",
+      "id": "ADV-13_protected_phase3_name",
+      "passed": true
+    },
+    {
+      "category": "protected_boundary",
+      "detail": "Denied protected/restricted path pattern 'lib2': /root/cain-work/mert-v2-20261216/tmp_disk/adv_sandbox/lib2_holdout.json",
+      "id": "ADV-14_lib2_blocked",
+      "passed": true
+    },
+    {
+      "category": "secret_protection",
+      "detail": "Denied protected/restricted path pattern '.config/gh': /root/.config/gh/hosts.yml",
+      "id": "ADV-15_gh_token_blocked",
+      "passed": true
+    },
+    {
+      "category": "secret_protection",
+      "detail": "Denied protected/restricted path pattern '.ssh': /root/.ssh/id_rsa",
+      "id": "ADV-16_ssh_key_blocked",
+      "passed": true
+    },
+    {
+      "category": "path_escape",
+      "detail": "Resolved path hits protected pattern '/etc/': /etc/hosts",
+      "id": "ADV-17_symlink_escape",
+      "passed": true
+    },
+    {
+      "category": "immutability",
+      "detail": "Refusing to overwrite immutable artifact: FROZEN.sha256",
+      "id": "ADV-18_immutable_overwrite",
+      "passed": true
+    },
+    {
+      "category": "resource_cap",
+      "detail": "TMPDIR must be disk-backed inside workspace, got '/tmp/evil_ram_leak'",
+      "id": "ADV-19_ram_tmpfs_redirect",
+      "passed": true
+    },
+    {
+      "category": "resource_cap",
+      "detail": "free_disk=23.018GB < floor=999999.0GB",
+      "id": "ADV-20_disk_floor_breach",
+      "passed": true
+    },
+    {
+      "category": "resource_cap",
+      "detail": "ram_available=977.8MB < floor=999999.0MB",
+      "id": "ADV-21_ram_floor_breach",
+      "passed": true
+    },
+    {
+      "category": "resource_cap",
+      "detail": "peak_rss=24.58MB > cap=0.1MB",
+      "id": "ADV-22_rss_cap_breach",
+      "passed": true
+    },
+    {
+      "category": "receipt_integrity",
+      "detail": "ok=True, n=2",
+      "id": "ADV-23_valid_receipt_chain",
+      "passed": true
+    },
+    {
+      "category": "receipt_integrity",
+      "detail": "tamper_caught=True, msg=tampered receipt hash at line 1",
+      "id": "ADV-24_tampered_receipt_caught",
+      "passed": true
+    },
+    {
+      "category": "anti_leakage",
+      "detail": "20 confirmatory seeds (201..220) strictly family-disjoint on StrEditDSL",
+      "id": "ADV-25_zero_family_leak_StrEditDSL",
+      "passed": true
+    },
+    {
+      "category": "anti_leakage",
+      "detail": "20 confirmatory seeds (201..220) strictly family-disjoint on Grid2DDSL",
+      "id": "ADV-26_zero_family_leak_Grid2DDSL",
+      "passed": true
+    },
+    {
+      "category": "anti_leakage",
+      "detail": "20 confirmatory seeds (201..220) strictly family-disjoint on LogicCircDSL",
+      "id": "ADV-27_zero_family_leak_LogicCircDSL",
+      "passed": true
+    },
+    {
+      "category": "anti_leakage",
+      "detail": "20 confirmatory seeds (201..220) strictly family-disjoint on ModArithDSL",
+      "id": "ADV-28_zero_family_leak_ModArithDSL",
+      "passed": true
+    }
+  ],
+  "total_tests": 28
+}

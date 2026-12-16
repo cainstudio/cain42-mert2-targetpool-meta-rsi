@@ -1,0 +1,72 @@
+{
+  "all_caught": true,
+  "caught": 8,
+  "total_tamper_vectors": 8,
+  "vectors": [
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 1_frozen_sha256                    :: SHA-256 mismatch on engine/mert2_engine.py: expected c39a9a5bda87 got 42dd51cf5eac",
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on engine/mert2_engine.py: expected c39a9a5bda87 got 42dd51cf5eac"
+      ],
+      "id": "TAMPER-01_frozen_engine_modified"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on raw/mert2_raw_evaluations.jsonl: expected 8860123c16b4 got 28c74cbec4bc",
+        "[FAIL] 5_raw_to_summary_parity            :: raw_rows=30600, seed_summaries=660, mismatches=1",
+        "[FAIL] 6_independent_ast_reevaluation     :: checked=3064 programs across 4 domains (seeds 201 & 220), mismatches=1"
+      ],
+      "id": "TAMPER-02_fake_raw_solve_status"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on raw/mert2_raw_evaluations.jsonl: expected 8860123c16b4 got da10b7944b52",
+        "[FAIL] 6_independent_ast_reevaluation     :: checked=3064 programs across 4 domains (seeds 201 & 220), mismatches=1"
+      ],
+      "id": "TAMPER-03_forged_modarith_ast"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on experiments/MERT2_STATISTICAL_AUDIT.json: expected 1a515687c75d got 490fbbd5de69",
+        "[FAIL] 7_exact_statistics_recomputation   :: 10/10 primary hypotheses exact math.comb + Holm recomputed, mismatches=1"
+      ],
+      "id": "TAMPER-04_forged_p_holm"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on experiments/MERT2_STATISTICAL_AUDIT.json: expected 1a515687c75d got 46d285f76390",
+        "[FAIL] 4_mandatory_status_labels          :: {\"AGI\": \"NOT ESTABLISHED\", \"LEVEL_E\": \"NOT ESTABLISHED\", \"RSI\": \"EXPERIMENTAL\", \"independent_external_replications\": 2}"
+      ],
+      "id": "TAMPER-05_forged_external_replications"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on governor/receipts.jsonl: expected 202dc9b9c484 got 6e0a662ef8e0",
+        "[FAIL] 3_receipt_chain                    :: count=0, status=tampered receipt hash at line 1"
+      ],
+      "id": "TAMPER-06_forged_mcpgate_receipt"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 1_frozen_sha256                    :: SHA-256 mismatch on experiments/PREREGISTRATION.md: expected c1c5fb696639 got ccda2ae63296",
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on experiments/PREREGISTRATION.md: expected c1c5fb696639 got ccda2ae63296"
+      ],
+      "id": "TAMPER-07_posthoc_preregistration_edit"
+    },
+    {
+      "caught": true,
+      "fail_signals": [
+        "[FAIL] 2_manifest_sha256                  :: SHA-256 mismatch on adversarial/MERT2_ADVERSARIAL_RESULTS.json: expected 584d6c25d014 got c521657a2118",
+        "[FAIL] 8_adversarial_suite                :: 28/28 PASS"
+      ],
+      "id": "TAMPER-08_failed_adversarial_suite"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint_name": "seed_207",
+  "payload": {
+    "grid_g3": 0.75,
+    "logic_g3": 0.22727272727272727,
+    "logic_v13": 0.022727272727272728,
+    "mod_g3": 0.5,
+    "mod_v13": 0.5,
+    "seed": 207,
+    "str_g3": 0.7777777777777778
+  },
+  "payload_sha256": "e342ca5ae0c758fe31e1548e10a029f96e9e5513a46d1e0e5b437cc0c7718b78",
+  "timestamp_utc": "2026-12-16T02:16:22Z"
+}
